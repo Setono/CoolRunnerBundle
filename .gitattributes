@@ -7,3 +7,4 @@
 /phpunit.xml.dist           export-ignore
 /psalm.xml                  export-ignore
 /README.md                  export-ignore
+/composer-dependency-analyser.php export-ignore
